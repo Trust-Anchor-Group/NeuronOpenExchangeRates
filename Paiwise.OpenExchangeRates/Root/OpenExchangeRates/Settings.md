@@ -31,7 +31,7 @@ if exists(Posted) then
 
 <p>
 <label for="ApiKey">API Key:</label>  
-<input type="text" id="ApiKey" name="ApiKey" value='{{GetSetting("Paiwise.OpenExchangeRates.ApiKey","")}}' autofocus required title="API Key for accessing openexchangerates.org."/>
+<input type="text" id="ApiKey" name="ApiKey" value="{{HtmlAttributeEncode(GetSetting("Paiwise.OpenExchangeRates.ApiKey",""))}}" autofocus required title="API Key for accessing openexchangerates.org."/>
 </p>
 
 <p>
