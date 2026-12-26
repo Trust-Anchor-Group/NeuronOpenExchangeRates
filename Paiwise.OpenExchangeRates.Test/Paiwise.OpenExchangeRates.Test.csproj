@@ -17,9 +17,9 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="MSTest.TestAdapter" Version="4.5.3" />
     <PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
-    <PackageReference Include="Waher.Mcp.Xmpp" Version="1.0.3" />
-    <PackageReference Include="Waher.Persistence" Version="2.1.0" />
-    <PackageReference Include="Waher.Persistence.Files" Version="3.0.0" />
+    <PackageReference Include="Waher.Mcp.Xmpp" Version="1.0.4" />
+    <PackageReference Include="Waher.Persistence" Version="2.2.1" />
+    <PackageReference Include="Waher.Persistence.Files" Version="3.0.3" />
   </ItemGroup>
 
   <ItemGroup>
